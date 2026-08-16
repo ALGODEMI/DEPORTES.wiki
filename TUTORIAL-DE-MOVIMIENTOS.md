@@ -8,6 +8,10 @@
 
 
 
+***
+
+# 
+
 
 
 ***
@@ -16,10 +20,23 @@
 
 
 
-
 ***
 
 # 
+
+
+
+***
+
+# 3
+
+TUTORIAL DE PARARSE DE MANOS
+
+https://www.instagram.com/reel/DW9nXCKsQw8/?igsh=dHA3cmVrbDNwdWxw
+
+***
+
+# 2
 
 TUTORIAL DE SALTO
 
