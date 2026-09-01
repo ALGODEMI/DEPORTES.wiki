@@ -1,4 +1,12 @@
 
+
+
+# 2 ejercicio con silla
+
+https://www.instagram.com/reel/DcqgTCaTadW/?igsi=dmVxdnk1bWhpZmM2
+
+***
+
 # 1
 
 Ejercicio con silla
