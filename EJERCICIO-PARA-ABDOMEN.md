@@ -1,6 +1,13 @@
 
 
 
+
+***
+
+# 8. Laterales
+
+https://www.instagram.com/reel/DcfrF-2TyFH/?igsi=bjJweXJjenZmNWZ3
+
 ***
 
 # 7.
